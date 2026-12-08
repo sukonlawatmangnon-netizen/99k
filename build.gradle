@@ -48,19 +48,6 @@ repositories {
             includeGroup("com.eliotlash.mclib")
         }
     }
-    // AAA Particles + Architectury (via Modrinth maven)
-    exclusiveContent {
-        forRepository {
-            maven {
-                name = 'Modrinth'
-                url = 'https://api.modrinth.com/maven'
-            }
-        }
-        forRepositories(fg.repository)
-        filter {
-            includeGroup 'maven.modrinth'
-        }
-    }
 }
 
 dependencies {
@@ -69,11 +56,6 @@ dependencies {
     // GeckoLib: used directly in code (Aurorakan sword item + renderer)
     implementation fg.deobf("software.bernie.geckolib:geckolib-forge-${minecraft_version}:${geckolib_version}")
     implementation("com.eliotlash.mclib:mclib:20")
-
-    // AAA Particles (Effekseer loader). Accessed ONLY by reflection in
-    // com.kensei.client.fx.AaaBridge, so it is runtime-only here.
-    runtimeOnly fg.deobf("maven.modrinth:aaa-particles:${aaa_version}")
-    runtimeOnly fg.deobf("maven.modrinth:architectury-api:${architectury_version}")
 }
 
 tasks.named('jar', Jar).configure {
