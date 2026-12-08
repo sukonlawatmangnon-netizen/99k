@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "forgotten_guardian:true_guardian",
+      "required": false
+    }
+  ]
+}

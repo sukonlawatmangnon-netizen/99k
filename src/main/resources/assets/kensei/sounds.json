@@ -1,0 +1,302 @@
+{
+  "slash1": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:entity.player.attack.sweep",
+        "type": "event",
+        "volume": 1,
+        "pitch": 1.2
+      }
+    ],
+    "subtitle": "subtitles.kensei.slash1"
+  },
+  "slash2": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:entity.player.attack.strong",
+        "type": "event",
+        "volume": 0.9,
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.kensei.slash2"
+  },
+  "slash3": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:entity.player.attack.crit",
+        "type": "event",
+        "volume": 1,
+        "pitch": 1
+      }
+    ],
+    "subtitle": "subtitles.kensei.slash3"
+  },
+  "shadow_step": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:entity.enderman.teleport",
+        "type": "event",
+        "volume": 0.5,
+        "pitch": 1.7
+      }
+    ],
+    "subtitle": "subtitles.kensei.shadow_step"
+  },
+  "counter": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:item.trident.return",
+        "type": "event",
+        "volume": 0.8,
+        "pitch": 1.6
+      }
+    ],
+    "subtitle": "subtitles.kensei.counter"
+  },
+  "air_step": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:entity.phantom.flap",
+        "type": "event",
+        "volume": 0.8,
+        "pitch": 1.6
+      }
+    ],
+    "subtitle": "subtitles.kensei.air_step"
+  },
+  "crescent": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:item.trident.throw",
+        "type": "event",
+        "volume": 1,
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.kensei.crescent"
+  },
+  "storm": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:entity.phantom.swoop",
+        "type": "event",
+        "volume": 1,
+        "pitch": 1.2
+      }
+    ],
+    "subtitle": "subtitles.kensei.storm"
+  },
+  "iai": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:item.trident.riptide_1",
+        "type": "event",
+        "volume": 1,
+        "pitch": 1.5
+      }
+    ],
+    "subtitle": "subtitles.kensei.iai"
+  },
+  "summon": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:block.beacon.activate",
+        "type": "event",
+        "volume": 1,
+        "pitch": 1.2
+      }
+    ],
+    "subtitle": "subtitles.kensei.summon"
+  },
+  "formation": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:block.beacon.power_select",
+        "type": "event",
+        "volume": 1,
+        "pitch": 0.8
+      }
+    ],
+    "subtitle": "subtitles.kensei.formation"
+  },
+  "ultimate": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:entity.lightning_bolt.thunder",
+        "type": "event",
+        "volume": 1,
+        "pitch": 1.2
+      }
+    ],
+    "subtitle": "subtitles.kensei.ultimate"
+  },
+  "roar": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:entity.ravager.roar",
+        "type": "event",
+        "volume": 1,
+        "pitch": 1.1
+      }
+    ],
+    "subtitle": "subtitles.kensei.roar"
+  },
+  "dawn": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:entity.warden.sonic_boom",
+        "type": "event",
+        "volume": 1,
+        "pitch": 1.1
+      }
+    ],
+    "subtitle": "subtitles.kensei.dawn"
+  },
+  "unseal": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:block.respawn_anchor.charge",
+        "type": "event",
+        "volume": 1,
+        "pitch": 0.6
+      }
+    ],
+    "subtitle": "subtitles.kensei.unseal"
+  },
+  "aurora_wave": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:entity.warden.attack_impact",
+        "type": "event",
+        "volume": 1,
+        "pitch": 1.2
+      }
+    ],
+    "subtitle": "subtitles.kensei.aurora_wave"
+  },
+  "spirit_call": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:entity.vex.charge",
+        "type": "event",
+        "volume": 1,
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.kensei.spirit_call"
+  },
+  "pet": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:entity.chicken.ambient",
+        "type": "event",
+        "volume": 0.6,
+        "pitch": 0.55
+      }
+    ],
+    "subtitle": "subtitles.kensei.pet"
+  },
+  "charm": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:entity.player.levelup",
+        "type": "event",
+        "volume": 0.6,
+        "pitch": 1.5
+      }
+    ],
+    "subtitle": "subtitles.kensei.charm"
+  },
+  "death_music": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:music_disc.mellohi",
+        "type": "event",
+        "volume": 1,
+        "pitch": 1
+      }
+    ],
+    "subtitle": "subtitles.kensei.death_music"
+  },
+  "death_wave": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:entity.wither.break_block",
+        "type": "event",
+        "volume": 1.5,
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.kensei.death_wave"
+  },
+  "golem_roar": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:entity.ravager.roar",
+        "type": "event",
+        "volume": 1.4,
+        "pitch": 0.55
+      }
+    ],
+    "subtitle": "subtitles.kensei.golem_roar"
+  },
+  "golem_slam": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:entity.iron_golem.attack",
+        "type": "event",
+        "volume": 1.4,
+        "pitch": 0.5
+      }
+    ],
+    "subtitle": "subtitles.kensei.golem_slam"
+  },
+  "golem_explode": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:entity.generic.explode",
+        "type": "event",
+        "volume": 1.5,
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.kensei.golem_explode"
+  },
+  "golem_throw": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:entity.iron_golem.attack",
+        "type": "event",
+        "volume": 1,
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.kensei.golem_throw"
+  }
+}

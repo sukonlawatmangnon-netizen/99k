@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "forgotten_guardian:forgotten_one",
+      "required": false
+    },
+    {
+      "id": "forgotten_guardian:ancient_guardian",
+      "required": false
+    },
+    {
+      "id": "forgotten_guardian:true_guardian",
+      "required": false
+    }
+  ]
+}

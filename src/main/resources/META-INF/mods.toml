@@ -1,0 +1,41 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="kensei"
+version="0.1.0"
+displayName="Kensei"
+description='''
+Kensei - ไก่ผู้ถือคาตานะ ศิษย์ดาบ และดาบตระกูลอรุณขาน
+'''
+
+[[dependencies.kensei]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.kensei]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.kensei]]
+modId="geckolib"
+mandatory=true
+versionRange="[4.4,5)"
+ordering="AFTER"
+side="BOTH"
+
+# AAA Particles is optional: without it (or without .efkefc files) the mod
+# falls back to code-drawn slash effects.
+[[dependencies.kensei]]
+modId="aaa_particles"
+mandatory=false
+versionRange="[1.4,)"
+ordering="AFTER"
+side="CLIENT"
